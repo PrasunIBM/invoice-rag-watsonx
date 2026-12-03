@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# ChromaDB
+invoice_db/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Temporary Files
+*.log
